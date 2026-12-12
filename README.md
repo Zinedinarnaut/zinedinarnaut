@@ -1,38 +1,16 @@
 <img src="/b6334182-NDJcGFgQMae3.jpg" alt="Araxyso banner">
 
-<h1 align="center">Hey, I’m Araxyso</h1>
+# Hey, I'm Ziz.
 
-<p align="center">
-  Full-stack developer, systems builder, and open-source maintainer<br />
-  Building native applications, scalable platforms, infrastructure, and experimental technology
-</p>
+I'm a developer from Sydney, Australia. I enjoy building things from
+scratch, experimenting with technology and understanding how things work.
 
----
+I work on whatever interests me, whether that's native applications,
+backend systems, networking, emulation or game development.
 
-### About
+My favourite programming languages are Rust and Elixir, though I
+also work with Swift.
 
-I’m a Sydney based developer focused on building software that is practical, maintainable, and designed to last.
+Outside of programming, I'm into cars, gaming and hardware.
 
-My work spans:
-
-- Native macOS applications built with SwiftUI, AppKit, and Metal
-- Full stack platforms, authentication, dashboards, and internal tooling
-- Infrastructure, self hosted services, networking, and automation
-- Developer tooling and custom systems
-- Game technology, emulation, graphics research, and experimental software
-
-I’m the creator and maintainer of **Sol**, an open source native Nintendo Switch emulation platform for Apple Silicon Macs.
-
-Sol combines a native AppKit/SwiftUI frontend, a dedicated engine bridge, and Metal focused graphics work, with an emphasis on inspectable architecture, reproducible builds, and community contribution.
-
-I care about clear architecture, honest engineering, and software that remains understandable long after the first release.
-
-<p align="center">
-  <strong>Build it properly. Document it clearly. Let it survive.</strong>
-</p>
-
----
-
-### Contact
-
-For collaboration, technical discussion, or contributions to Sol, feel free to reach out.
+Most of my projects start with curiosity.
