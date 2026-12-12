@@ -1,4 +1,4 @@
-<img src="/b6334182-NDJcGFgQMae3.jpg" alt="Araxyso banner">
+<img src="/ziz_banner.png" alt="Ziz banner">
 
 # Hey, I'm Ziz.
 
