@@ -1,11 +1,10 @@
 <img src="/ziz_banner.png" alt="Ziz banner">
 
 # Hey, I'm Ziz.
+I'm a software engineer based in Sydney, Australia, focused on native
+software, systems engineering and infrastructure.
 
-I'm a software developer based in Sydney, Australia, with an interest in
-systems engineering, native software and emerging technologies.
-
-I primarily work with Rust, Swift and Elixir. I enjoy building software
+I primarily work with Rust, Swift, Appkit, Metal and Elixir. I enjoy building software
 from scratch, experimenting with new architectures and understanding
 technology at a lower level.
 
